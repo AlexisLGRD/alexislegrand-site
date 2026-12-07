@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: VOTRE-IDENTIFIANT-GITHUB/alexislegrand-site
+  repo: AlexisLGRD/alexislegrand-site
   branch: main
 
 locale: fr
