@@ -1,0 +1,45 @@
+backend:
+  name: github
+  repo: VOTRE-IDENTIFIANT-GITHUB/alexislegrand-site
+  branch: main
+
+locale: fr
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: contenu
+    label: Contenu du site
+    files:
+      - name: projets
+        label: Projets (Réalisation, Montage)
+        file: data/projets.json
+        fields:
+          - label: Projets
+            name: projets
+            widget: list
+            summary: "{{fields.titre}}"
+            fields:
+              - { label: Titre, name: titre, widget: string }
+              - label: Catégorie
+                name: categorie
+                widget: select
+                options:
+                  - { label: Réalisation, value: realisation }
+                  - { label: Montage — YouTube, value: youtube }
+                  - { label: Montage — TV, value: tv }
+              - { label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+              - { label: Lien de la vidéo (YouTube ou Vimeo), name: video, widget: string, required: false }
+              - { label: Miniature (facultatif pour YouTube), name: miniature, widget: image, required: false }
+              - { label: Description courte (chaîne, client…), name: description, widget: string, required: false }
+      - name: profil
+        label: Profil, À propos et Contact
+        file: data/profil.json
+        fields:
+          - { label: Nom, name: nom, widget: string }
+          - { label: Titre, name: titre, widget: string }
+          - { label: Texte À propos (sépare les paragraphes par une ligne vide), name: texte, widget: text }
+          - { label: Photo, name: photo, widget: image, required: false }
+          - { label: E-mail, name: email, widget: string }
+          - { label: Lien Instagram, name: instagram, widget: string, required: false }
+          - { label: Lien LinkedIn, name: linkedin, widget: string, required: false }
