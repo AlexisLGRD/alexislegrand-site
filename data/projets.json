@@ -34,6 +34,20 @@
       "video": "https://www.youtube.com/watch?v=ZnyTtMsUFNI&t=8s",
       "description": "Afropunk  Festival",
       "categorie": "youtube"
+    },
+    {
+      "titre": "Public Sénat",
+      "categorie": "tv",
+      "date": "2025-12-06",
+      "description": "Maires au bord de la crise de nerf",
+      "video": "https://youtu.be/yiVdoBRuKLE"
+    },
+    {
+      "titre": "Public Sénat",
+      "categorie": "tv",
+      "date": "2023-07-08",
+      "video": "https://youtu.be/iKZoog6JWBE",
+      "description": "Villes moyennes, l'autres visage des émeutes"
     }
   ]
 }
