@@ -55,6 +55,13 @@
       "description": "La séance est levée",
       "date": "2023-09-01",
       "categorie": "tv"
+    },
+    {
+      "titre": "Public Sénat",
+      "date": "2025-02-01",
+      "video": "https://youtu.be/dfLS93cF8Cg?si=np-xbDY_GGwJvrt-",
+      "description": "Les coulisses d'une censure historique",
+      "categorie": "tv"
     }
   ]
 }
