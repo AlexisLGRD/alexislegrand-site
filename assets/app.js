@@ -21,7 +21,7 @@ function render(){
   [].forEach.call(seg.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",String(b.dataset.sub===ST.s))});
   CUR=list();
   grid.innerHTML=CUR.length?CUR.map(function(p,i){
-    var inner='<div class="thumb">'+thumb(p)+'</div><time>'+esc(fmt(p.date))+'</time><h3>'+esc(p.titre)+'</h3>'+(p.description?'<p>'+esc(p.description)+'</p>':"");
+    var inner='<div class="thumb">'+thumb(p)+'</div><h3>'+esc(p.titre)+'</h3>'+(p.description?'<p>'+esc(p.description)+'</p>':"");
     return p.video?'<button class="card" type="button" data-i="'+i+'">'+inner+'</button>':'<article class="card">'+inner+'</article>'}).join(""):'<p class="empty">Bientôt de nouveaux projets</p>';
 }
 function route(){var h=location.hash.replace(/^#\/?/,"").split("/");

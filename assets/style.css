@@ -40,7 +40,7 @@ button.card:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
 .card .thumb{position:relative;aspect-ratio:16/9;display:grid;place-items:center;font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--cream);background:linear-gradient(135deg,#14110F,#3a241b);overflow:hidden}
 .card .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .card time{display:block;margin-top:12px;font-size:12px;font-weight:800;letter-spacing:.14em}
-.card h3{font-weight:800;font-size:20px;line-height:1.2;margin-top:4px}
+.card h3{font-weight:800;font-size:20px;line-height:1.2;margin-top:14px}
 .card p{font-size:14px;margin-top:4px;opacity:.75}
 .veil{position:fixed;inset:0;background:rgba(20,17,15,.62);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .3s;z-index:9}
 .veil.on{opacity:1;pointer-events:auto}
