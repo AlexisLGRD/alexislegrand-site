@@ -1,3 +1,11 @@
 {
-  "projets": []
+  "projets": [
+    {
+      "titre": "Test",
+      "categorie": "youtube",
+      "video": "https://www.youtube.com/watch?v=Z8LHQQAKwGo&t=551s",
+      "date": "2026-12-03",
+      "description": "STREETPRESS - Témoignage : La réalité derrière les plateaux TV"
+    }
+  ]
 }
