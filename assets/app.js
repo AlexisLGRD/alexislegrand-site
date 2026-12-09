@@ -47,9 +47,8 @@ lb.querySelector(".close").onclick=closeLb;lb.addEventListener("click",function(
 veil.onclick=closeAll;
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(!lb.hidden)closeLb();else closeAll()}});
 window.addEventListener("hashchange",route);
-var hv=$("#hv");hv.addEventListener("error",function(){hv.remove()},true);
-var src=hv.querySelector("source");if(src)src.addEventListener("error",function(){hv.remove()});
+function hero(u){var h=$("#hv");if(!h||!u)return;h.addEventListener("error",function(){h.remove()});h.src=u;var r=h.play();if(r&&r.catch)r.catch(function(){})}
 Promise.all([get("data/projets.json"),get("data/profil.json")]).then(function(r){
-  D.projets=(r[0]&&r[0].projets)||[];D.profil=r[1]||{};fill();route()});
+  D.projets=(r[0]&&r[0].projets)||[];D.profil=r[1]||{};fill();route();hero(D.profil.video_accueil||"images/hero.mp4")});
 route();
 })();
