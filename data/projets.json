@@ -69,6 +69,34 @@
       "date": "2026-11-01",
       "video": "https://youtube.com/shorts/wfv_MGa-dZo?feature=share",
       "description": "Couronne d'épine"
+    },
+    {
+      "titre": "France TV",
+      "categorie": "tv",
+      "date": "2024-02-09",
+      "video": "https://youtu.be/jA1Ay_SYCfY",
+      "description": "Vignerons - Les jeunes assurent la relève"
+    },
+    {
+      "titre": "Beau Boucan",
+      "categorie": "realisation",
+      "date": "2025-03-09",
+      "video": "https://youtube.com/shorts/LJzA9oCjuy0",
+      "description": "Teaser - 2025"
+    },
+    {
+      "titre": "Beau Boucan",
+      "categorie": "realisation",
+      "date": "2026-05-09",
+      "video": "https://youtube.com/shorts/t8vwTRKz5rY?feature=share",
+      "description": "Teaser - 2026"
+    },
+    {
+      "titre": "Furie",
+      "categorie": "realisation",
+      "date": "2026-10-09",
+      "video": "https://youtube.com/shorts/iZbKsGeyQGo",
+      "description": "Teaser - BASTOS"
     }
   ]
 }
