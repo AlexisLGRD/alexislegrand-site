@@ -41,5 +41,6 @@ collections:
           - { label: Texte À propos (sépare les paragraphes par une ligne vide), name: texte, widget: text }
           - { label: Photo, name: photo, widget: image, required: false }
           - { label: E-mail, name: email, widget: string }
+          - { label: Téléphone, name: telephone, widget: string, required: false }
           - { label: Lien Instagram, name: instagram, widget: string, required: false }
           - { label: Lien LinkedIn, name: linkedin, widget: string, required: false }

@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Alexis Le Grand — Réalisateur et monteur</title>
-<meta name="description" content="Alexis Le Grand, réalisateur et monteur. Vidéos sur mesure pour les artisans, montage de documentaires et de reportages pour les médias.">
-<meta property="og:title" content="Alexis Le Grand — Réalisateur et monteur">
-<meta property="og:description" content="Vidéos sur mesure pour les artisans, montage de documentaires et de reportages.">
+<title>Alexis Le Grand — Monteur et réalisateur</title>
+<meta name="description" content="Alexis Le Grand, monteur et réalisateur. Montage de documentaires et de reportages pour les médias, vidéos sur mesure pour les artisans.">
+<meta property="og:title" content="Alexis Le Grand — Monteur et réalisateur">
+<meta property="og:description" content="Montage de documentaires et de reportages, vidéos sur mesure pour les artisans.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://alexislegrand.fr/">
 <link rel="canonical" href="https://alexislegrand.fr/">
@@ -16,7 +16,6 @@
 </head>
 <body>
 <nav>
-  <button class="tag t1" type="button" aria-label="Langue">FR</button>
   <button class="tag t2" type="button" data-open="about">À propos</button>
   <button class="tag t3" type="button" data-open="contact">Contact</button>
 </nav>
@@ -26,15 +25,16 @@
     <video id="hv" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="images/hero.mp4" type="video/mp4"></video>
     <div class="shade"></div>
     <h1 id="h-nom">Alexis<br>Le Grand</h1>
-    <p id="h-titre">Réalisateur et monteur</p>
+    <p id="h-titre">Monteur et réalisateur</p>
   </div>
-  <a class="row" href="#/realisation" style="--c:var(--lime)"><span class="num">01</span><h2>Réalisation</h2><span class="arrow">→</span></a>
-  <a class="row" href="#/montage" style="--c:var(--lilac)"><span class="num">02</span><h2>Montage</h2><span class="sub">YouTube · TV</span><span class="arrow">→</span></a>
+  <a class="row" href="#/montage" style="--c:var(--lilac)"><span class="num">01</span><h2>Montage</h2><span class="sub">YouTube · TV</span><span class="arrow">→</span></a>
+  <a class="row" href="#/realisation" style="--c:var(--lime)"><span class="num">02</span><h2>Réalisation</h2><span class="arrow">→</span></a>
 </main>
 
 <section id="view" aria-live="polite">
   <div class="top"><a class="tag t1" href="#">← Retour</a></div>
   <h1 id="vtitle"></h1>
+  <p class="kicker" id="vsub" hidden>Sélection</p>
   <div class="seg" id="seg" hidden>
     <button type="button" data-sub="youtube">YouTube</button>
     <button type="button" data-sub="tv">TV</button>
@@ -49,7 +49,7 @@
   <div class="about">
     <div>
       <h2 id="a-nom">Alexis<br>Le Grand</h2>
-      <div class="role" id="a-titre">Réalisateur et monteur</div>
+      <div class="role" id="a-titre">Monteur et réalisateur</div>
       <div id="a-texte"></div>
     </div>
     <div class="photo" id="a-photo" hidden></div>
@@ -61,7 +61,8 @@
   <button class="close" type="button">Fermer ✕</button>
   <h2>Parlons<br>de votre projet</h2>
   <a class="mail" id="c-mail" href="#"></a>
-  <p class="small"><a href="mentions-legales.html">Mentions légales</a></p>
+  <a class="tel" id="c-tel" href="#" hidden></a>
+  <a class="legal" href="mentions-legales.html">Mentions légales</a>
 </aside>
 
 <div class="lb" id="lb" hidden><button class="close" type="button">Fermer ✕</button><div class="frame" id="frame"></div></div>

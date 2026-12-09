@@ -6,6 +6,7 @@ html,body{height:100%}
 body{background:var(--bg);color:var(--fg);font-family:"Archivo","Arial Black",Arial,sans-serif;font-weight:500;overflow:hidden}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
 a{color:inherit}
+[hidden]{display:none!important}
 nav{position:fixed;top:calc(env(safe-area-inset-top,0px) + 18px);right:clamp(14px,3vw,40px);display:flex;gap:10px;z-index:6}
 .tag{display:inline-block;text-decoration:none;color:var(--ink);font-weight:800;text-transform:uppercase;letter-spacing:.2em;font-size:12px;padding:12px 18px;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
 .tag:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
@@ -29,6 +30,7 @@ main{height:100%;display:flex;flex-direction:column}
 #view.on{display:block}
 .top{display:flex;align-items:center;margin-bottom:46px}
 #view h1{font-weight:900;text-transform:uppercase;font-size:clamp(40px,9vw,120px);line-height:.95;letter-spacing:-.02em;margin-bottom:24px}
+.kicker{font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:clamp(13px,1.6vw,18px);margin:-10px 0 28px}
 .seg{display:inline-flex;gap:10px;margin-bottom:32px}
 .seg[hidden]{display:none}
 .seg button{font-weight:800;text-transform:uppercase;letter-spacing:.12em;padding:11px 22px;border:2px solid var(--ink)}
@@ -62,6 +64,8 @@ button.card:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
 .links:empty{display:none}
 .links a{font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:12px}
 .mail{display:block;clear:both;font-weight:900;font-size:clamp(20px,4vw,34px);word-break:break-all;margin:18px 0 8px}
+.tel{display:block;font-weight:900;font-size:clamp(20px,4vw,34px);margin:8px 0}
+.legal{position:absolute;left:clamp(20px,4vw,48px);bottom:16px;font-size:11px;letter-spacing:.04em;opacity:.65}
 .small{font-size:13px;opacity:.7}
 .lb{position:fixed;inset:0;z-index:20;background:rgba(20,17,15,.88);padding:24px;flex-direction:column;align-items:center;justify-content:center;gap:14px}
 .lb:not([hidden]){display:flex}

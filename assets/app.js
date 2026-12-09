@@ -2,7 +2,7 @@
 var $=function(s){return document.querySelector(s)};
 var COUL={realisation:"var(--lime)",montage:"var(--lilac)"};
 var D={projets:[],profil:{}},ST={v:"",s:"youtube"},CUR=[];
-var view=$("#view"),grid=$("#grid"),seg=$("#seg"),vtitle=$("#vtitle"),veil=$("#veil"),lb=$("#lb"),frame=$("#frame");
+var view=$("#view"),grid=$("#grid"),seg=$("#seg"),vtitle=$("#vtitle"),vsub=$("#vsub"),veil=$("#veil"),lb=$("#lb"),frame=$("#frame");
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function get(u){return fetch(u).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
 function ytId(u){var m=/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/|live\/))([\w-]{11})/.exec(u||"");return m&&m[1]}
@@ -17,7 +17,7 @@ function render(){
   vtitle.textContent=ST.v==="montage"?"Montage":"Réalisation";
   view.style.background=COUL[ST.v];view.classList.add("on");
   document.title=vtitle.textContent+" — Alexis Le Grand";
-  seg.hidden=ST.v!=="montage";
+  seg.hidden=ST.v!=="montage";vsub.hidden=ST.v!=="montage";
   [].forEach.call(seg.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",String(b.dataset.sub===ST.s))});
   CUR=list();
   grid.innerHTML=CUR.length?CUR.map(function(p,i){
@@ -37,7 +37,8 @@ function fill(){var p=D.profil||{};
   if(p.photo){var ph=$("#a-photo");ph.innerHTML='<img src="'+esc(p.photo)+'" alt="'+esc(p.nom||"Portrait")+'">';ph.hidden=false}
   var l=[];if(p.instagram)l.push('<a href="'+esc(p.instagram)+'" target="_blank" rel="noopener">Instagram ↗</a>');
   if(p.linkedin)l.push('<a href="'+esc(p.linkedin)+'" target="_blank" rel="noopener">LinkedIn ↗</a>');$("#a-links").innerHTML=l.join("");
-  var m=$("#c-mail");if(p.email){m.textContent=p.email;m.href="mailto:"+p.email}else{m.hidden=true}}
+  var m=$("#c-mail");if(p.email){m.textContent=p.email;m.href="mailto:"+p.email}else{m.hidden=true}
+  var t=$("#c-tel");if(p.telephone){t.textContent=p.telephone;t.href="tel:"+p.telephone.replace(/[^\d+]/g,"");t.hidden=false}}
 [].forEach.call(seg.querySelectorAll("button"),function(b){b.onclick=function(){location.hash="#/montage/"+b.dataset.sub}});
 grid.addEventListener("click",function(e){var c=e.target.closest(".card[data-i]");if(c)openVideo(CUR[+c.dataset.i])});
 [].forEach.call(document.querySelectorAll("[data-open]"),function(b){b.onclick=function(){closeAll();$("#"+b.dataset.open).classList.add("on");veil.classList.add("on")}});
