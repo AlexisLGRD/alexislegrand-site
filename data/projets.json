@@ -5,41 +5,41 @@
       "categorie": "youtube",
       "video": "https://www.youtube.com/watch?v=Z8LHQQAKwGo&t=551s",
       "date": "2026-12-03",
-      "description": "La réalité derrière les plateaux TV"
+      "description": "La réalité derrière les plateaux TV - 23min"
     },
     {
       "titre": "StreetPress - FACT",
       "categorie": "youtube",
       "date": "2026-11-26",
       "video": "https://www.youtube.com/watch?v=5bJMrl6sjTQ",
-      "description": "La plus grande marche nationaliste d'Europe"
+      "description": "La plus grande marche nationaliste d'Europe - 12min"
     },
     {
       "titre": "StreetPress,Blast et Reflet -  FACT",
       "categorie": "youtube",
       "date": "2024-03-26",
       "video": "https://www.youtube.com/watch?v=IQ3VMApRTSo&t=352s",
-      "description": "Enquête sur Patrick Drahi"
+      "description": "Enquête sur Patrick Drahi - 17min"
     },
     {
       "titre": "StreetPress - Témoignage",
       "categorie": "youtube",
       "date": "2026-11-24",
       "video": "https://www.youtube.com/watch?v=53zxYWtA3Ng&t=9s",
-      "description": "Agressé, il attend 6 ans pour un procès"
+      "description": "Agressé, il attend 6 ans pour un procès - 12min"
     },
     {
       "titre": "Trax Magazine",
       "date": "2015-07-17",
       "video": "https://www.youtube.com/watch?v=ZnyTtMsUFNI&t=8s",
-      "description": "Afropunk  Festival",
+      "description": "Afropunk Festival - 8min",
       "categorie": "youtube"
     },
     {
       "titre": "Public Sénat",
       "categorie": "tv",
       "date": "2025-12-06",
-      "description": "Maires au bord de la crise de nerf",
+      "description": "Maires au bord de la crise de nerf - 26min",
       "video": "https://youtu.be/yiVdoBRuKLE"
     },
     {
@@ -47,12 +47,12 @@
       "categorie": "tv",
       "date": "2023-07-08",
       "video": "https://youtu.be/iKZoog6JWBE",
-      "description": "Villes moyennes, l'autres visage des émeutes"
+      "description": "Villes moyennes, l'autres visage des émeutes - 26min"
     },
     {
       "titre": "Public Sénat",
       "video": "https://youtu.be/NrGiqdJjOLA",
-      "description": "La séance est levée",
+      "description": "La séance est levée - 9min",
       "date": "2023-09-01",
       "categorie": "tv"
     },
@@ -60,7 +60,7 @@
       "titre": "Public Sénat",
       "date": "2025-12-17",
       "video": "https://youtu.be/dfLS93cF8Cg?si=np-xbDY_GGwJvrt-",
-      "description": "Les coulisses d'une censure historique",
+      "description": "Les coulisses d'une censure historique - 26min",
       "categorie": "tv"
     },
     {
@@ -74,7 +74,7 @@
       "titre": "France TV",
       "categorie": "tv",
       "date": "2024-02-09",
-      "video": "https://youtu.be/jA1Ay_SYCfY",
+      "video": "https://youtu.be/J2go8quYWtM",
       "description": "Vignerons - Les jeunes assurent la relève"
     },
     {
@@ -96,21 +96,21 @@
       "categorie": "tv",
       "date": "2022-04-09",
       "video": "https://youtu.be/-h3NzyvRluM",
-      "description": "C Politique - Semaine Pol"
+      "description": "C Politique / Semaine Pol - 6min"
     },
     {
       "titre": "Public Sénat",
       "categorie": "tv",
       "date": "2026-03-09",
       "video": "https://youtu.be/yiDe-MlOA8c",
-      "description": "JO 2030, le pari risqué des Alpes du sud"
+      "description": "JO 2030, le pari risqué des Alpes du sud - 26min"
     },
     {
       "titre": "France TV",
       "categorie": "tv",
       "date": "2024-09-10",
-      "video": "https://vimeo.com/1012042405?fl=tl&fe=ec",
-      "description": "En route pour les championats du monde"
+      "video": "https://youtu.be/a0WSUHGm_Tw",
+      "description": "En route pour les championats du monde - 2min"
     }
   ]
 }
