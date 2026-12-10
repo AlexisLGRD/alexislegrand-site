@@ -12,7 +12,7 @@ nav{position:fixed;top:calc(env(safe-area-inset-top,0px) + 18px);right:clamp(14p
 .tag:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
 .t1{background:var(--cream)}.t2{background:var(--lime)}.t3{background:var(--coral)}
 main{height:100%;display:flex;flex-direction:column}
-.hero{flex:1.7;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:0 clamp(16px,4vw,64px) 28px;background:linear-gradient(165deg,#3a241b 0%,#14110F 70%);color:#F4EBDD}
+.hero{flex:2.8;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:0 clamp(16px,4vw,64px) 28px;background:linear-gradient(165deg,#3a241b 0%,#14110F 70%);color:#F4EBDD}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,17,15,.75),rgba(20,17,15,.1) 60%)}
 .hero h1,.hero p{position:relative}
@@ -73,3 +73,9 @@ button.card:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
 .frame{width:min(1100px,100%);aspect-ratio:16/9;border:3px solid var(--cream);box-shadow:8px 8px 0 var(--ink);background:#000}
 .frame iframe{width:100%;height:100%;border:0;display:block}
 @media (prefers-reduced-motion:reduce){.sheet,.row,.veil,.tag,.card{transition:none}}
+
+@media (hover:hover){
+.row{transition:flex-grow .45s cubic-bezier(.3,.7,.2,1),padding .25s}
+.row:hover{flex-grow:1.25}
+}
+@media (prefers-reduced-motion:reduce){.row{transition:none!important}}
