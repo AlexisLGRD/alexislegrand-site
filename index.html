@@ -60,8 +60,15 @@
 <aside class="sheet" id="contact" aria-label="Contact">
   <button class="close" type="button">Fermer ✕</button>
   <h2>Parlons<br>de votre projet</h2>
-  <a class="mail" id="c-mail" href="#"></a>
-  <a class="tel" id="c-tel" href="#" hidden></a>
+  <form id="cf" name="contact" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="contact">
+    <p class="hp" hidden><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <label>Nom<input name="nom" required autocomplete="name"></label>
+    <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+    <label>Votre projet<textarea name="message" rows="5" required></textarea></label>
+    <button class="send" type="submit">Envoyer</button>
+    <p class="msg" id="cf-msg" role="status" hidden></p>
+  </form>
   <a class="legal" href="mentions-legales.html">Mentions légales</a>
 </aside>
 

@@ -36,15 +36,20 @@ function fill(){var p=D.profil||{};
   $("#a-texte").innerHTML=(p.texte||"").split(/\n\s*\n/).filter(Boolean).map(function(t){return "<p>"+esc(t)+"</p>"}).join("");
   if(p.photo){var ph=$("#a-photo");ph.innerHTML='<img src="'+esc(p.photo)+'" alt="'+esc(p.nom||"Portrait")+'">';ph.hidden=false}
   var l=[];if(p.instagram)l.push('<a href="'+esc(p.instagram)+'" target="_blank" rel="noopener">Instagram ↗</a>');
-  if(p.linkedin)l.push('<a href="'+esc(p.linkedin)+'" target="_blank" rel="noopener">LinkedIn ↗</a>');$("#a-links").innerHTML=l.join("");
-  var m=$("#c-mail");if(p.email){m.textContent=p.email;m.href="mailto:"+p.email}else{m.hidden=true}
-  var t=$("#c-tel");if(p.telephone){t.textContent=p.telephone;t.href="tel:"+p.telephone.replace(/[^\d+]/g,"");t.hidden=false}}
+  if(p.linkedin)l.push('<a href="'+esc(p.linkedin)+'" target="_blank" rel="noopener">LinkedIn ↗</a>');$("#a-links").innerHTML=l.join("");}
 [].forEach.call(seg.querySelectorAll("button"),function(b){b.onclick=function(){location.hash="#/montage/"+b.dataset.sub}});
 grid.addEventListener("click",function(e){var c=e.target.closest(".card[data-i]");if(c)openVideo(CUR[+c.dataset.i])});
 [].forEach.call(document.querySelectorAll("[data-open]"),function(b){b.onclick=function(){closeAll();$("#"+b.dataset.open).classList.add("on");veil.classList.add("on")}});
 [].forEach.call(document.querySelectorAll(".sheet .close"),function(b){b.onclick=closeAll});
 lb.querySelector(".close").onclick=closeLb;lb.addEventListener("click",function(e){if(e.target===lb)closeLb()});
 veil.onclick=closeAll;
+var cf=$("#cf"),cm=$("#cf-msg");
+function say(t,err){cm.textContent=t;cm.className="msg"+(err?" err":"");cm.hidden=false}
+cf.addEventListener("submit",function(e){e.preventDefault();var b=cf.querySelector(".send");b.disabled=true;cm.hidden=true;
+  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(cf)).toString()})
+  .then(function(r){if(!r.ok)throw 0;cf.reset();say("Merci, votre message est bien parti. Je vous réponds très vite.")})
+  .catch(function(){say("L'envoi a échoué. Merci de réessayer dans un instant.",1)})
+  .then(function(){b.disabled=false})});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){if(!lb.hidden)closeLb();else closeAll()}});
 window.addEventListener("hashchange",route);
 function hero(u){var h=$("#hv");if(!h||!u)return;h.addEventListener("error",function(){h.remove()});h.src=u;var r=h.play();if(r&&r.catch)r.catch(function(){})}
